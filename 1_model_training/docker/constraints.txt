@@ -1,0 +1,23 @@
+# Pinned versions for reproducible builds of the TF2 Object Detection image.
+# Matched to the base image tensorflow/tensorflow:2.15.0-gpu
+# (Python 3.11, CUDA 12.2, cuDNN 8.9) and the TF Models commit pinned in the notebook.
+#
+# protobuf must stay at 3.20.x: TF 2.15 needs <5, and sagemaker-training 4.9.0
+# needs <=3.20.3. sagemaker-training 5.x requires protobuf>=5.28.1 and cannot be used.
+tensorflow==2.15.0
+keras==2.15.0
+tf-models-official==2.15.0
+tensorflow-text==2.15.0
+tensorflow-datasets==4.9.4
+tensorflow-io==0.36.0
+tensorflow-io-gcs-filesystem==0.36.0
+protobuf==3.20.3
+numpy==1.24.4
+pillow==9.5.0
+# lvis pulls in opencv-python; keep both OpenCV packages on the same version.
+opencv-python==4.8.1.78
+opencv-python-headless==4.8.1.78
+apache-beam==2.53.0
+pyparsing==2.4.7
+sacrebleu==2.2.0
+sagemaker-training==4.9.0
